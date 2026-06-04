@@ -80,9 +80,9 @@ export default function Footer() {
         <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 lg:gap-10">
           {/* Brand */}
           <div className="col-span-2 md:col-span-4 lg:col-span-2">
-            <a href="#" className="block mb-4">
+            <a href="https://calius.digital/" target="_blank" rel="noopener noreferrer" className="block mb-4">
               <span className="font-serif text-2xl font-bold tracking-widest uppercase">
-                Luxe Mode
+                Calius Digital
               </span>
               <p className="text-[10px] tracking-[0.3em] text-gold uppercase font-sans font-medium mt-0.5">
                 Fashion Marketplace
@@ -152,7 +152,7 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-zinc-500 text-xs text-center md:text-left">
-              © 2026 LUXE MODE Fashion Marketplace. Hak cipta dilindungi undang-undang.
+              © 2026 <a href="https://calius.digital/" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors">Calius Digital</a>. Hak cipta dilindungi undang-undang.
             </p>
             {/* Payment methods */}
             <div className="flex flex-wrap items-center gap-2 justify-center">
